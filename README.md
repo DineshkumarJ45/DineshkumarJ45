@@ -97,7 +97,6 @@ I'm continuously learning and exploring new technologies to build intelligent, e
 - Integrated REST APIs into AI-powered workflows.
 
 ---
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -107,7 +106,6 @@ I'm continuously learning and exploring new technologies to build intelligent, e
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DineshkumarJ45&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
----
 
 ## 🧰 Tools & Technologies
 
