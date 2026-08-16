@@ -26,7 +26,7 @@
 <!-- ===================== CONNECT ===================== -->
 
 <p align="center">
-  <a href="https://dineshkumarj-portfolio.vercel.app/">
+  <a href="http://jrdineshkumar.vercel.app/">
     <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-00D9FF?style=for-the-badge&labelColor=111827" />
   </a>
   <a href="https://www.linkedin.com/in/dineshkumar-j-2a7ba5282/">
@@ -189,9 +189,9 @@ Gained hands-on experience in software development projects and practical applic
 
 <p align="center">
 
-<a href="YOUR_PORTFOLIO_URL">🌐 Portfolio</a>
+<a href="http://jrdineshkumar.vercel.app/">🌐 Portfolio</a>
 &nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="YOUR_LINKEDIN_URL">💼 LinkedIn</a>
+<a href="https://www.linkedin.com/in/dineshkumar-jr/">💼 LinkedIn</a>
 &nbsp;&nbsp;•&nbsp;&nbsp;
 <a href="https://unstop.com/u/dinesj31206">🚀 Unstop</a>
 &nbsp;&nbsp;•&nbsp;&nbsp;
